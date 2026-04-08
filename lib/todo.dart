@@ -9,6 +9,7 @@ class Todo {
   @override
   String toString() {
     String status;
+    
     if(isDone) {
       status = '[x]';
     } else {
